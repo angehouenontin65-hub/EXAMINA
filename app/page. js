@@ -1,0 +1,22 @@
+
+export default function Home() {
+  return (
+    <main style={{
+      minHeight: "100vh",
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      justifyContent: "center",
+      background: "#0f172a",
+      color: "white",
+      fontFamily: "Arial, sans-serif",
+      padding: "24px",
+      textAlign: "center"
+    }}>
+      <h1 style={{ fontSize: "48px" }}>EXAMENIA</h1>
+      <p>Plateforme universitaire d'entraînement et d'évaluation.</p>
+      <p>Physique · Techniques instrumentales</p>
+      <p>Physiologie animale · Microbiologie générale</p>
+    </main>
+  );
+}
